@@ -17,7 +17,7 @@ public partial class Livro
 
     public string? CaminhoImagem { get; set; }
 
-    public int IdAutor { get; set; }
+    public int IdAutor { get; set; } 
 
     public int IdStatus { get; set; }
 

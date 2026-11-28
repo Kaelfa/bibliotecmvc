@@ -236,3 +236,5 @@ C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compresse
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\k8831ii7ro-{0}-srrls8eled-srrls8eled.gz
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\46b2e8ks3d-{0}-m208mdywpp-m208mdywpp.gz
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\bshqdals3a-{0}-6d2fbgxhne-6d2fbgxhne.gz
+C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\bin\Debug\net10.0\DotNetEnv.dll
+C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\bin\Debug\net10.0\Superpower.dll
