@@ -60,7 +60,7 @@ using (var scope = app.Services.CreateScope())
 
     // Busca os usuários que ainda possuem a senha de teste em texto puro.
     var usuarios = contexto.Usuario
-        .Where(u => u.Senha == "123456")
+        .Where(u => u.Senha == "admin456")
         .ToList();
 
     foreach (var usuario in usuarios)
